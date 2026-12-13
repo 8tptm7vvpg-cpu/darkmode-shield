@@ -12,3 +12,6 @@ Extract all files into the root of a dedicated GitHub repository. In Settings > 
 No LAN discovery, port scanning, packet capture, IP geolocation, device permissions, third-party scripts, telemetry, file uploads or actual protection. The browser cannot see intermediate network hops or other apps. Roads are logical links, not actual network routes. Unknown endpoints are visibility boundaries, not confirmed blocked packets. GitHub receives ordinary hosting requests. The CSP restricts fetches to the hosting origin. No automatic external intelligence requests. No persistent app storage. Off cancels the active pulse fetch; animations pause when inactive or hidden. Do not use sensitive files or production systems. Not independently security audited or tested on physical iPhone.
 
 Globe outlines: Natural Earth public-domain low-resolution country geometry, simplified locally. No external map tiles. Geographic boundaries are illustrative and not authoritative.
+
+## 0.3.1
+Home screen shortcuts open both maps. Simulate traffic and Simulate global activity run locally for 15 seconds, even with Shield off. No live threat feed.
