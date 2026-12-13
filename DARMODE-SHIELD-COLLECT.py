@@ -1,4 +1,4 @@
-import json, urllib.request, xml.etree.ElementTree as ET, datetime as dt, re, email.utils, pathlib
+import html, json, urllib.request, xml.etree.ElementTree as ET, datetime as dt, re, email.utils, pathlib
 from urllib.parse import urlparse
 now=dt.datetime.now(dt.timezone.utc); reports=[]; errors=[]
 def fetch(url):
@@ -22,7 +22,7 @@ try:
         title=x.findtext('title','')[:250]; url=x.findtext('link',''); date=email.utils.parsedate_to_datetime(x.findtext('pubDate',''))
         if date.tzinfo is None: date=date.replace(tzinfo=dt.timezone.utc)
         if now-date>dt.timedelta(days=14) or urlparse(url).hostname!='www.bleepingcomputer.com' or urlparse(url).scheme!='https': continue
-        reports.append(dict(title=title,summary='Published cybersecurity news headline. Read the original article for details and verification.',source='BleepingComputer (news reporting)',date=date.isoformat(),url=url,**location(title)))
+        reports.append(dict(title=title,summary=html.unescape(re.sub(r'<[^>]*>', ' ', x.findtext('description','')))[:700] or 'Published cybersecurity news headline. Read the original article for details and verification.',source='BleepingComputer (news reporting)',date=date.isoformat(),url=url,**location(title)))
 except Exception: errors.append('News feed unavailable')
 if not reports: raise SystemExit('No source reports retrieved; retaining previous snapshot')
 pathlib.Path('DARMODE-SHIELD-RADAR.json').write_text(json.dumps(dict(updated=now.isoformat(),reports=reports,errors=errors),ensure_ascii=False,indent=2))

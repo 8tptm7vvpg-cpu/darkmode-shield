@@ -1,0 +1,4 @@
+# DARKMODE SHIELD 0.6 incremental update
+Upload the seven application files in this package to the root of the existing repository, replacing index.html and DARMODE-SHIELD-COLLECT.py. Do not delete existing GEO.js, favicon, pulse file, RADAR.json or .github workflows. Do not upload this folder itself. Commit to main. Existing Pages workflow should deploy the changes. Run the existing collector again to populate improved news summaries. Open the site with ?v=006. No workflow reinstallation required. Existing snapshot is intentionally not included to avoid overwriting collected reports.
+
+The meter is a snapshot attention indicator, not a device security assessment. Unknown locations are symbolic equator markers. External source links open in separate tabs. Browser runtime and live collection have not been tested for this release.
