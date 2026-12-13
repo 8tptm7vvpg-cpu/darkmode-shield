@@ -1,13 +1,2 @@
-# DARKMODE SHIELD 0.4 — Interface & Usability
-
-Extract all files into the GitHub Pages publishing root. Commit and open the repository Pages root (index.html), not an old versioned HTML file. Remove obsolete versioned files if desired. The new CSS and JS filenames avoid stale cached assets.
-
-## Test
-- Home: activate senses and test connection (same-origin static file only).
-- Radar: rotate, zoom, select illustrative markers, run demo. No live intelligence feed.
-- World: pan, zoom, select shield nodes and roads, simulate traffic.
-- Probe: try sample (expected mismatch), disposable file (10 MB max), encryption round trip, reset.
-- Settings: glow, text size, reduced motion, health interval, event limit, demo toggle, clear session and defaults. Settings are session-only.
-
-## Boundaries
-Browser lab, not device protection. No external dependencies, uploads, file execution, device permissions or persistent storage. Existing favicon retained. Public reference links open only on user action. Use non-sensitive test files only. No independent security audit.
+# SHIELD 0.5 — deployment
+Extract into repository root, including hidden `.github/workflows` (use GitHub web editor to create these paths if upload omits them). Settings > Pages > Build and deployment > Source: GitHub Actions. Enable Actions and allow the collector contents-write permission if repository policy permits. In Actions run Refresh public cybersecurity intelligence manually; after success the Deploy SHIELD Pages workflow publishes the snapshot. If needed run Deploy SHIELD Pages manually. Scheduled collection every three hours is best effort, not real-time. Default branch assumed main for push-triggered deployment. Open index.html via Pages root. Browser loads same-origin JSON on startup and on Refresh reports. No API keys. Initial JSON is intentionally empty. CISA KEV and BleepingComputer RSS access and terms must be checked before production use. If both feeds fail, prior snapshot remains; stale status after six hours. Country pins only for conservative headline matches, approximate country centers, not attack origin. Unplaced reports remain in list. No global risk score. No personal data uploads, device scanning or packet capture. Incoming bytes are response bodies, not all device traffic. Use disposable files only. Demo globe is fictional; Refresh reports restores published view. Workflows and browser runtime not tested on GitHub or iPhone.
