@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T06:43:46.238898+00:00",
+  "updated": "2026-12-16T04:22:21.082979+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-142119 · ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "source": "CISA KEV",
+      "date": "2026-12-15",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-123903 · Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "source": "CISA KEV",
+      "date": "2026-12-15",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-140097 · Vite Improper Encoding or Escaping of Output Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
@@ -93,18 +107,74 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-80325 · Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "source": "CISA KEV",
-      "date": "2026-12-04",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T15:53:52-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
     },
     {
-      "title": "CVE-2026-80326 · Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "source": "CISA KEV",
-      "date": "2026-12-04",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T15:00:03-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T11:18:25-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T11:00:30-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T10:01:11-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+    },
+    {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T06:14:19-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T04:54:27-05:00",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+    },
+    {
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T03:55:30-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T03:47:51-05:00",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+    },
+    {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-15T02:29:12-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
     },
     {
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -140,76 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-14T10:01:11-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-14T09:04:56-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-    },
-    {
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-14T07:53:26-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
-    },
-    {
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-14T06:46:23-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
-    },
-    {
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-14T05:40:07-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-    },
-    {
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-14T03:44:29-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
-    },
-    {
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-13T10:26:13-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
-    },
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-12T12:50:56-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-12T10:16:54-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-    },
-    {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-12T09:10:19-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-11T15:16:48-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
     }
   ],
   "errors": []
