@@ -1,110 +1,152 @@
 {
-  "updated": "2026-12-16T17:18:17.868303+00:00",
+  "updated": "2026-12-17T00:09:42.211753+00:00",
   "reports": [
     {
-      "title": "CVE-2026-142119 · ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "title": "CVE-2022-32793 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
       "source": "CISA KEV",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-123903 · Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "title": "CVE-2022-26771 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
       "source": "CISA KEV",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-140097 · Vite Improper Encoding or Escaping of Output Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "title": "CVE-2024-3157 · Google Chromium Out-of-Bounds Write Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "source": "CISA KEV",
-      "date": "2026-12-11",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-136858 · JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "title": "CVE-2026-120017 · SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
       "source": "CISA KEV",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-147577 · Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "title": "CVE-2025-29927 · Vercel Next.js Improper Authorization Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "source": "CISA KEV",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-0342 · Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "title": "CVE-2026-86934 · Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
       "source": "CISA KEV",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-105519 · Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "title": "CVE-2026-58072 · Veeam Service Provider Console Path Traversal Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
       "source": "CISA KEV",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-23871 · Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "title": "CVE-2026-58073 · Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-52910 · Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "title": "CVE-2026-41225 · F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-142748 · Microsoft .NET Framework Code Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "title": "CVE-2025-54249 · Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-145717 · F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "title": "CVE-2025-4576 · Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-144435 · F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "title": "CVE-2025-4123 · Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-131530 · Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "title": "CVE-2025-4388 · Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
       "source": "CISA KEV",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-145693 · Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "title": "CVE-2025-46337 · ADOdb SQL Injection Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
       "source": "CISA KEV",
-      "date": "2026-12-07",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-139934 · Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "title": "CVE-2024-38474 · Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
       "source": "CISA KEV",
-      "date": "2026-12-04",
+      "date": "2026-12-16",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T17:32:21-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T16:37:40-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T15:46:03-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T15:42:34-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T14:04:36-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-16T13:15:05-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
     },
     {
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -168,48 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-15T15:53:52-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-    },
-    {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T15:00:03-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
-    },
-    {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T11:18:25-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
-    },
-    {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T11:00:30-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-    },
-    {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T10:01:11-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
-    },
-    {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T06:14:19-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-    },
-    {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-15T04:54:27-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
     }
   ],
   "errors": []
