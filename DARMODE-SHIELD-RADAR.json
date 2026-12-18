@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:39:22.682531+00:00",
+  "updated": "2026-12-18T09:41:28.637573+00:00",
   "reports": [
     {
       "title": "CVE-2026-151754 · Barracuda Email Security Gateway OS Command Injection Vulnerability",
@@ -107,6 +107,20 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-18T04:16:32-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-18T03:13:51-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -196,20 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-16T17:32:21-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-16T16:37:40-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-16T15:46:03-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
     }
   ],
   "errors": []
