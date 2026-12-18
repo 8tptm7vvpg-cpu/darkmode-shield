@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:45:43.923992+00:00",
+  "updated": "2026-12-18T00:39:22.682531+00:00",
   "reports": [
     {
       "title": "CVE-2026-151754 · Barracuda Email Security Gateway OS Command Injection Vulnerability",
@@ -11,6 +11,13 @@
     {
       "title": "CVE-2026-154269 · Drupal Core Missing Authorization Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "source": "CISA KEV",
+      "date": "2026-12-17",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-133146 · Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "source": "CISA KEV",
       "date": "2026-12-17",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
@@ -100,11 +107,11 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2025-4388 · Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-17T15:19:23-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
     },
     {
       "title": "Redis suffers security breach exposing customer database backups",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-16T15:46:03-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-16T15:42:34-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
     }
   ],
   "errors": []
