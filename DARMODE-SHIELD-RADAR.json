@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:17:09.818482+00:00",
+  "updated": "2026-12-19T19:08:01.620204+00:00",
   "reports": [
     {
       "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
@@ -107,6 +107,20 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-19T10:26:32-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-19T10:17:34-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -196,20 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-17T11:38:25-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-    },
-    {
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-17T10:29:51-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware   ",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-17T10:01:11-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ],
   "errors": []
