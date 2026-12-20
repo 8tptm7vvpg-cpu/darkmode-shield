@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:25:29.860842+00:00",
+  "updated": "2026-12-20T19:21:57.711783+00:00",
   "reports": [
     {
       "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
@@ -107,6 +107,13 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-20T10:26:44-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
+    {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-17T12:32:37-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-17T11:38:25-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
     }
   ],
   "errors": []
