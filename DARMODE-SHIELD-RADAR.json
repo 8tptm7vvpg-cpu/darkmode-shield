@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:41:32.705930+00:00",
+  "updated": "2026-12-21T21:06:19.653245+00:00",
   "reports": [
     {
       "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
@@ -107,6 +107,55 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T16:02:55-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T14:02:59-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    },
+    {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T11:01:21-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T10:26:55-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T10:01:11-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T07:56:24-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T06:38:02-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
       "source": "BleepingComputer (news reporting)",
@@ -161,55 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-18T14:54:51-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T10:00:10-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T06:24:48-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T05:20:40-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T04:16:32-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T03:13:51-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-17T15:19:23-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-17T14:24:00-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
     }
   ],
   "errors": []
