@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:06:19.653245+00:00",
+  "updated": "2026-12-22T02:41:53.618209+00:00",
   "reports": [
     {
       "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
@@ -107,7 +107,14 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-21T18:00:16-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-21T16:02:55-05:00",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-18T15:12:09-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-18T14:54:51-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     }
   ],
   "errors": []
