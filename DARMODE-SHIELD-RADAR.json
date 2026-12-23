@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-23T10:11:06.532221+00:00",
+  "updated": "2026-12-23T19:02:00.544185+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-156441 · Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-125615 · Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-144980 · Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-138442 · ServiceNow AI Platform Unsafe Reflection Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
@@ -79,32 +107,46 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-155112 · Mitel MiCollab OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T13:33:14-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
     },
     {
-      "title": "CVE-2026-151754 · Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "source": "CISA KEV",
-      "date": "2026-12-17",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T12:40:49-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     },
     {
-      "title": "CVE-2026-154269 · Drupal Core Missing Authorization Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "source": "CISA KEV",
-      "date": "2026-12-17",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T10:00:10-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
     },
     {
-      "title": "CVE-2026-133146 · Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "source": "CISA KEV",
-      "date": "2026-12-17",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T08:54:39-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T05:40:05-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T04:34:17-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     },
     {
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
@@ -168,48 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-22T05:05:05-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-22T04:01:11-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-21T18:00:16-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-    },
-    {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-21T16:02:55-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-21T14:02:59-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-    },
-    {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-21T11:01:21-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-21T10:26:55-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
     }
   ],
   "errors": []
