@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:02:00.544185+00:00",
+  "updated": "2026-12-24T01:30:27.041703+00:00",
   "reports": [
     {
       "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -107,6 +107,20 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T15:56:29-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-23T15:19:22-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    },
+    {
       "title": "W3C resets all account passwords after hackers breach its systems",
       "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -196,20 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-22T07:17:34-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-22T06:11:31-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-22T05:05:05-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
     }
   ],
   "errors": []
