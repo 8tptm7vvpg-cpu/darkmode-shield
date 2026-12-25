@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:40:02.026711+00:00",
+  "updated": "2026-12-25T18:44:49.111026+00:00",
   "reports": [
     {
       "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -107,6 +107,13 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-25T10:21:32-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-23T03:30:49-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-22T17:32:06-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
     }
   ],
   "errors": []
