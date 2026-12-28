@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-28T11:38:39.933561+00:00",
+  "updated": "2026-12-28T22:32:27.306006+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-152654 · SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "source": "CISA KEV",
+      "date": "2026-12-28",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-139968 · Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "source": "CISA KEV",
+      "date": "2026-12-28",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-155261 · Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "source": "CISA KEV",
+      "date": "2026-12-28",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
@@ -86,25 +107,53 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-146857 · Mitel MiCollab SQL Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T16:37:41-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
     },
     {
-      "title": "CVE-2026-155117 · Mitel MiCollab Untrusted Search Path Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T14:59:35-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
     },
     {
-      "title": "CVE-2026-155111 · Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T10:45:22-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T10:23:54-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T09:39:18-05:00",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T08:28:56-05:00",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T07:23:41-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -161,55 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-24T09:00:43-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-24T08:02:50-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-24T05:50:25-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-24T04:49:51-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-23T15:56:29-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-23T15:19:22-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-23T13:33:14-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-23T12:40:49-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     }
   ],
   "errors": []
