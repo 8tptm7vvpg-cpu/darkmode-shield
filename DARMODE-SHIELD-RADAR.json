@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T17:18:46.527315+00:00",
+  "updated": "2026-12-29T23:42:18.997281+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-161211 · Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "source": "CISA KEV",
+      "date": "2026-12-29",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-52728 · pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "source": "CISA KEV",
+      "date": "2026-12-29",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2020-15175 · Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "source": "CISA KEV",
+      "date": "2026-12-29",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-149358 · CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "source": "CISA KEV",
+      "date": "2026-12-29",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-152654 · SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
@@ -79,32 +107,18 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-146888 · Mitel MiCollab OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-29T15:36:45-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
     },
     {
-      "title": "CVE-2026-146879 · Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "CVE-2026-146868 · Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "CVE-2026-146859 · Mitel MiCollab OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-29T14:17:32-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -196,20 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-28T09:39:18-05:00",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T08:28:56-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
-    },
-    {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T07:23:41-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     }
   ],
   "errors": []
