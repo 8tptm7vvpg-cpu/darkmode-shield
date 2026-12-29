@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:32:27.306006+00:00",
+  "updated": "2026-12-29T07:13:59.360325+00:00",
   "reports": [
     {
       "title": "CVE-2026-152654 · SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -107,6 +107,13 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-28T17:51:08-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
+    {
       "title": "Blackboard confirms security breach behind global LMS outage",
       "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-24T15:35:45-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-24T09:00:43-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
     }
   ],
   "errors": []
