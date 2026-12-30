@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:03:17.656589+00:00",
+  "updated": "2026-12-30T23:39:52.443628+00:00",
   "reports": [
     {
       "title": "CVE-2026-107105 · Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -107,6 +107,13 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T17:47:28-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
       "title": "Princess Cruises phishing emails use real customer booking data",
       "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-29T05:56:50-05:00",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
-    },
-    {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T04:16:32-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
     }
   ],
   "errors": []
