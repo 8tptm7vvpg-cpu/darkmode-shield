@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-30T06:36:42.165037+00:00",
+  "updated": "2026-12-30T17:03:17.656589+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-107105 · Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-149566 · Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-13403 · Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-107101 · Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-94182 · PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-160616 · PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-160618 · PaperCut MF External Control of File Name or Path Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "CVE-2026-160619 · PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "source": "CISA KEV",
+      "date": "2026-12-30",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-161211 · Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
@@ -51,60 +107,53 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-      "source": "CISA KEV",
-      "date": "2026-12-23",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T11:31:42-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
     },
     {
-      "title": "CVE-2026-156441 · Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "source": "CISA KEV",
-      "date": "2026-12-23",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T10:26:18-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
     },
     {
-      "title": "CVE-2026-125615 · Six Apart Movable Type OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "source": "CISA KEV",
-      "date": "2026-12-23",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T08:58:29-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
     },
     {
-      "title": "CVE-2026-144980 · Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "source": "CISA KEV",
-      "date": "2026-12-23",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T08:10:18-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     },
     {
-      "title": "CVE-2026-138442 · ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "source": "CISA KEV",
-      "date": "2026-12-22",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T07:51:52-05:00",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     },
     {
-      "title": "CVE-2026-145459 · Apple iOS and iPadOS SQL Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "source": "CISA KEV",
-      "date": "2026-12-22",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T04:16:32-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
     },
     {
-      "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "CVE-2026-152079 · Acronis Backup OS Command Injection Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "source": "CISA KEV",
-      "date": "2026-12-18",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-30T03:14:11-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -161,55 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-29T04:16:32-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
-    },
-    {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T03:14:58-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T17:51:08-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T16:37:41-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-    },
-    {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T14:59:35-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T10:45:22-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T10:23:54-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-28T09:39:18-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
     }
   ],
   "errors": []
