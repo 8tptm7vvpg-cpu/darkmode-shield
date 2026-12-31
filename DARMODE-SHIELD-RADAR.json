@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31T06:30:24.780861+00:00",
+  "updated": "2026-12-31T17:15:16.025671+00:00",
   "reports": [
+    {
+      "title": "CVE-2026-160777 · Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "CISA lists this vulnerability as known exploited. Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "source": "CISA KEV",
+      "date": "2026-12-31",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
     {
       "title": "CVE-2026-107105 · Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "CISA lists this vulnerability as known exploited. Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
@@ -100,11 +107,32 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "CVE-2026-155261 · Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "summary": "CISA lists this vulnerability as known exploited. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
-      "source": "CISA KEV",
-      "date": "2026-12-28",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-31T11:14:11-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-31T10:49:47-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-31T09:45:30-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2026-12-31T03:15:23-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -182,34 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-29T11:32:43-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T10:00:16-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T09:43:10-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T07:28:42-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T05:56:50-05:00",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
     }
   ],
   "errors": []
