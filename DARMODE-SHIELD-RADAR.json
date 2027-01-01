@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:59:57.157691+00:00",
+  "updated": "2027-01-01T17:29:15.137614+00:00",
   "reports": [
     {
       "title": "CVE-2026-160777 · Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -107,6 +107,13 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2027-01-01T08:31:39-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -203,13 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-29T15:36:45-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T14:17:32-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     }
   ],
   "errors": []
