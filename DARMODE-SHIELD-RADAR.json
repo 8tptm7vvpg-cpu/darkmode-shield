@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:29:15.488748+00:00",
+  "updated": "2027-01-02T16:19:46.311125+00:00",
   "reports": [
     {
       "title": "CVE-2026-160777 · Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -107,6 +107,20 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     {
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2027-01-02T11:04:44-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+    },
+    {
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+      "source": "BleepingComputer (news reporting)",
+      "date": "2027-01-02T10:11:21-05:00",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
+    },
+    {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
       "source": "BleepingComputer (news reporting)",
@@ -171,7 +185,7 @@
     },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-30T08:58:29-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
@@ -196,20 +210,6 @@
       "source": "BleepingComputer (news reporting)",
       "date": "2026-12-30T04:16:32-05:00",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-30T03:14:11-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "source": "BleepingComputer (news reporting)",
-      "date": "2026-12-29T15:36:45-05:00",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
     }
   ],
   "errors": []
